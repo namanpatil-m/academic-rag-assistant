@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  rag-assistant:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./chroma_db:/app/chroma_db
+      - ./data_docs:/app/data_docs
+    environment:
+      - EMBEDDING_MODEL_NAME=all-MiniLM-L6-v2
+      - CHROMA_PERSIST_DIRECTORY=./chroma_db

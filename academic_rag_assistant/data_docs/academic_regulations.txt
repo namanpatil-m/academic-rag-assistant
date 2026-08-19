@@ -1,0 +1,9 @@
+COMPUTER SCIENCE & ENGINEERING CURRICULUM AND EXAM REGULATIONS
+Academic Grading Structure:
+- 10-point relative grading scale.
+- Minimum 75% attendance mandatory in each registered theory and lab course to appear for end-semester examinations.
+- Credit requirements: Total 160 credits required for the award of B.Tech Degree in Computer Science and Engineering.
+
+Major Project Guidelines:
+- Final year students must undertake an industry-aligned capstone project in semesters 7 and 8 under a designated faculty supervisor.
+- Evaluation includes project demo, code review, plagiarism verification (<15% threshold), and formal viva voce.
